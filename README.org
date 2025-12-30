@@ -1,83 +1,98 @@
+#+title: auto-save-buffers.el
 #+author: conao3
-#+date: <2018-10-25 Thu>
 
 [[https://github.com/conao3/auto-save-buffers.el][https://raw.githubusercontent.com/conao3/files/master/blob/headers/png/auto-save-buffers.el.png]]
 [[https://github.com/conao3/auto-save-buffers.el/blob/master/LICENSE][https://img.shields.io/github/license/conao3/auto-save-buffers.el.svg?style=flat-square]]
 [[https://github.com/conao3/auto-save-buffers.el/releases][https://img.shields.io/github/tag/conao3/auto-save-buffers.el.svg?style=flat-square]]
-[[https://travis-ci.org/conao3/auto-save-buffers.el][https://img.shields.io/travis/conao3/auto-save-buffers.el/master.svg?style=flat-square]]
-[[https://app.codacy.com/project/conao3/auto-save-buffers.el/dashboard][https://img.shields.io/codacy/grade/eeaf10d8113d4273833410e5809c6519.svg?logo=codacy&style=flat-square]]
 [[https://www.patreon.com/conao3][https://img.shields.io/badge/patreon-become%20a%20patron-orange.svg?logo=patreon&style=flat-square]]
 [[https://twitter.com/conao_3][https://img.shields.io/badge/twitter-@conao__3-blue.svg?logo=twitter&style=flat-square]]
-[[https://join.slack.com/t/conao3-support/shared_invite/enQtNjUzMDMxODcyMjE1LTA4ZGRmOWYwZWE3NmE5NTkyZjk3M2JhYzU2ZmRkMzdiMDdlYTQ0ODMyM2ExOGY0OTkzMzZiMTNmZjJjY2I5NTM][https://img.shields.io/badge/chat-on_slack-blue.svg?logo=slack&style=flat-square]]
+[[https://conao3-support.slack.com/join/shared_invite/zt-32da65rhs-0bmDLGGC0VkS8TEQC3tMEA][https://img.shields.io/badge/chat-on_slack-blue.svg?logo=slack&style=flat-square]]
 
-This emacs-lisp is backup copy by http://0xcc.net/misc/auto-save/auto-save-buffers.el
+Automatic buffer saving for Emacs. Save your buffers automatically when Emacs goes idle.
 
-This repository is used by my init.el
+* Overview
 
-* Table of Contents
-- [[#description][Description]]
-- [[#install][Install]]
-- [[#usage][Usage]]
-- [[#information][Information]]
-  - [[#donation][Donation]]
-  - [[#community][Community]]
-  - [[#contribute][Contribute]]
-  - [[#license][License]]
-  - [[#author][Author]]
-  - [[#contributors][Contributors]]
+This package provides a simple mechanism to automatically save modified buffers after a configurable idle period. Originally written by Katsumi Yamaoka and maintained as a backup from [[http://0xcc.net/misc/auto-save/][0xcc.net]].
 
-* Description
-http://0xcc.net/misc/auto-save/
+* Features
 
-元のコードは山岡克美氏が書いてくださった (ELF:01128)
+- Automatically saves all modified file-visiting buffers when Emacs is idle
+- Configurable idle time before saving
+- Toggle auto-save on/off with a keybinding
+- Lightweight and unobtrusive
 
-* Install
-1. Clone
-   #+begin_src sh
-     git clone https://github.com/conao3/auto-save-buffers.el.git
-   #+end_src
+* Installation
 
-2. Require on your init.el
-   #+begin_src emacs-lisp
-     (require 'auto-save-buffers)
-   #+end_src
+** Manual Installation
+
+Clone the repository and add it to your load path:
+
+#+begin_src sh
+git clone https://github.com/conao3/auto-save-buffers.el.git
+#+end_src
+
+#+begin_src emacs-lisp
+(add-to-list 'load-path "/path/to/auto-save-buffers.el")
+(require 'auto-save-buffers)
+#+end_src
+
+** With use-package
+
+#+begin_src emacs-lisp
+(use-package auto-save-buffers
+  :load-path "/path/to/auto-save-buffers.el"
+  :config
+  (run-with-idle-timer 0.5 t 'auto-save-buffers))
+#+end_src
 
 * Usage
-#+BEGIN_SRC elisp
-  (require 'auto-save-buffers)
-  (run-with-idle-timer 0.5 t 'auto-save-buffers) ; アイドル0.5秒で保存
-#+END_SRC
 
-auto-save-buffers の on/off を切り替えるためのキー定義 (C-x a s)
-#+BEGIN_SRC elisp
-  (define-key ctl-x-map "as" 'auto-save-buffers-toggle)
-#+END_SRC
+** Basic Setup
 
-* Information
+Add the following to your init file to enable auto-saving after 0.5 seconds of idle time:
+
+#+begin_src emacs-lisp
+(require 'auto-save-buffers)
+(run-with-idle-timer 0.5 t 'auto-save-buffers)
+#+end_src
+
+** Toggle Auto-Save
+
+Bind a key to toggle auto-save functionality on and off:
+
+#+begin_src emacs-lisp
+(define-key ctl-x-map "as" 'auto-save-buffers-toggle)
+#+end_src
+
+This binds =C-x a s= to toggle auto-saving.
+
+* Support
+
 ** Donation
-I love OSS and I am dreaming of working on it as *full-time* job.
 
-*With your support*, I will be able to spend more time at OSS!
+If you find this package useful, consider supporting the maintainer:
 
 [[https://www.patreon.com/conao3][https://c5.patreon.com/external/logo/become_a_patron_button.png]]
 
 ** Community
-All feedback and suggestions are welcome!
 
-You can use github issues, but you can also use [[https://join.slack.com/t/conao3-support/shared_invite/enQtNjUzMDMxODcyMjE1LTA4ZGRmOWYwZWE3NmE5NTkyZjk3M2JhYzU2ZmRkMzdiMDdlYTQ0ODMyM2ExOGY0OTkzMzZiMTNmZjJjY2I5NTM][Slack]]
-if you want a more casual conversation.
+All feedback and suggestions are welcome. You can open issues on GitHub or join the [[https://conao3-support.slack.com/join/shared_invite/zt-32da65rhs-0bmDLGGC0VkS8TEQC3tMEA][Slack community]] for discussions.
 
-** Contribution
-Feel free to send PR!
+** Contributing
 
-** License
+Contributions are welcome. Feel free to submit pull requests or report issues.
+
+* License
+
 #+begin_example
-  The MIT License (MIT)
-  Copyright (c) Naoya Yamashita - https://conao3.com
-  https://github.com/conao3/auto-save-buffers.el/blob/master/LICENSE
+The MIT License (MIT)
+Copyright (c) Naoya Yamashita - https://conao3.com
+https://github.com/conao3/auto-save-buffers.el/blob/master/LICENSE
 #+end_example
 
-** Author
+* Credits
+
+** Original Author
 - Katsumi Yamaoka
 
 ** Contributors
