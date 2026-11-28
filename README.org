@@ -1,8 +1,8 @@
 #+author: conao3
 
-#+html: <p align="center"><img src="docs/assets/banner.png" alt="auto-save-buffers.el: Automatically save your buffers when Emacs goes idle" width="880"></p>
+#+html: <p align="center"><img src="docs/assets/banner.png" alt="auto-save-buffers.el: Backup copy of auto-save-buffers.el, which saves Emacs buffers when idle" width="880"></p>
 
-#+html: <p align="center"><strong>Automatically save your buffers when Emacs goes idle</strong></p>
+#+html: <p align="center"><strong>Backup copy of auto-save-buffers.el, which saves Emacs buffers when idle</strong></p>
 
 #+html: <p align="center"><a href="https://elispore.conao3.com/?q=repo:conao3/auto-save-buffers.el"><img src="https://img.shields.io/static/v1?label=elispore&message=auto-save-buffers.el&color=c96442" alt="Elispore"></a> <a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/auto-save-buffers.el" alt="License"></a> <a href="https://github.com/conao3/auto-save-buffers.el/stargazers"><img src="https://img.shields.io/github/stars/conao3/auto-save-buffers.el?style=flat" alt="GitHub stars"></a></p>
 
