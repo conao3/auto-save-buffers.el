@@ -1,12 +1,15 @@
-#+title: auto-save-buffers.el
 #+author: conao3
 
-[[https://github.com/conao3/auto-save-buffers.el][https://raw.githubusercontent.com/conao3/files/master/blob/headers/png/auto-save-buffers.el.png]]
-[[https://github.com/conao3/auto-save-buffers.el/blob/master/LICENSE][https://img.shields.io/github/license/conao3/auto-save-buffers.el.svg?style=flat-square]]
-[[https://github.com/conao3/auto-save-buffers.el/releases][https://img.shields.io/github/tag/conao3/auto-save-buffers.el.svg?style=flat-square]]
-[[https://www.patreon.com/conao3][https://img.shields.io/badge/patreon-become%20a%20patron-orange.svg?logo=patreon&style=flat-square]]
-[[https://twitter.com/conao_3][https://img.shields.io/badge/twitter-@conao__3-blue.svg?logo=twitter&style=flat-square]]
-[[https://conao3-support.slack.com/join/shared_invite/zt-32da65rhs-0bmDLGGC0VkS8TEQC3tMEA][https://img.shields.io/badge/chat-on_slack-blue.svg?logo=slack&style=flat-square]]
+#+html: <p align="center"><img src="docs/assets/banner.png" alt="auto-save-buffers.el: Automatically save your buffers when Emacs goes idle" width="880"></p>
+
+#+html: <p align="center"><strong>Automatically save your buffers when Emacs goes idle</strong></p>
+
+#+html: <p align="center"><a href="https://elispore.conao3.com/?q=repo:conao3/auto-save-buffers.el"><img src="https://img.shields.io/static/v1?label=elispore&message=auto-save-buffers.el&color=c96442" alt="Elispore"></a> <a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/auto-save-buffers.el" alt="License"></a> <a href="https://github.com/conao3/auto-save-buffers.el/stargazers"><img src="https://img.shields.io/github/stars/conao3/auto-save-buffers.el?style=flat" alt="GitHub stars"></a></p>
+
+#+html: <p align="center"><a href="#installation">Install</a> | <a href="#usage">Usage</a> | <a href="#license">License</a></p>
+
+#+html: <h1>auto-save-buffers.el</h1>
+
 
 Automatic buffer saving for Emacs. Save your buffers automatically when Emacs goes idle.
 
@@ -77,6 +80,8 @@ If you find this package useful, consider supporting the maintainer:
 ** Community
 
 All feedback and suggestions are welcome. You can open issues on GitHub or join the [[https://conao3-support.slack.com/join/shared_invite/zt-32da65rhs-0bmDLGGC0VkS8TEQC3tMEA][Slack community]] for discussions.
+
+Follow the maintainer on [[https://twitter.com/conao_3][Twitter]].
 
 ** Contributing
 
