@@ -87,13 +87,15 @@ Follow the maintainer on [[https://twitter.com/conao_3][Twitter]].
 
 Contributions are welcome. Feel free to submit pull requests or report issues.
 
+Run =make check= with Emacs, or =make check EMACS=/path/to/emacs= to select
+an executable. This runs Checkdoc, treats byte-compilation warnings as errors,
+and runs ERT with temporary files. It does not require external ELisp packages.
+
 * License
 
-#+begin_example
-The MIT License (MIT)
 Copyright (c) Naoya Yamashita - https://conao3.com
-https://github.com/conao3/auto-save-buffers.el/blob/master/LICENSE
-#+end_example
+
+GPL-3.0-or-later. See [[file:LICENSE][LICENSE]].
 
 * Credits
 
